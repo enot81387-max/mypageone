@@ -74,9 +74,3 @@ https://enot81387-max.github.io/mypageone/ <--- прямая ссылка на �
 - **Современный браузер** (Chrome, Firefox, Edge, Safari 15+)
 - **Интернет** — только для загрузки Three.js с CDN (можно заменить на локальный)
 
-### Шаги
-
-1. **Клонируй репозиторий**:
-   ```bash
-   git clone https://github.com/username/voxelcraft.git
-   cd voxelcraft
