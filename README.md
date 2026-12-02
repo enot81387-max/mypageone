@@ -1,3 +1,5 @@
+To view the README in English, open the file Readme EN.txt.
+
 моя страница с майнкрафтом 
 все управление в натсройках и так далее
 ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
