@@ -9,9 +9,6 @@ https://enot81387-max.github.io/mypageone/ <--- прямая ссылка на �
 
 > Полноценная 3D-игра в стиле Minecraft на Three.js с защищённым лаунчером на Python, мультиплеером и сохранением мира.
 
-[![Three.js](https://img.shields.io/badge/Three.js-r160-blue)](https://threejs.org/)
-[![Python](https://img.shields.io/badge/Python-3.7%2B-yellow)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-green)]()
 
 ---
 
