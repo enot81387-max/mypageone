@@ -1,3 +1,4 @@
+Для просмотра README на русском откройте файл [REAMDE.MD]([путь/к/файлу.расширение](https://github.com/enot81387-max/mypageone))
 My page with Minecraft.
 All the controls are in the settings and so on.
 ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
