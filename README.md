@@ -1,4 +1,5 @@
-To view the README in English, open the file Readme EN.txt.
+To view the README in English, open the file [Readme EN](https://github.com/enot81387-max/mypageone/blob/main/Readme%20EN.md)
+
 
 моя страница с майнкрафтом 
 все управление в натсройках и так далее
